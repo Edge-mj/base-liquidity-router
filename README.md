@@ -6,7 +6,7 @@ A collection of decentralized finance tools to monitor, route, and interact with
 ```javascript
 // Base DEX Pool Tracker
 const poolAddress = "0x8453...PoolAddress";
-const minLiquidityThreshold = 50007; // USD
+const minLiquidityThreshold = 50008; // USD
 
 function verifyPoolDepth(currentDepth) {
     if (currentDepth < minLiquidityThreshold) {
